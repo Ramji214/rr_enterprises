@@ -1,0 +1,6 @@
+{
+  "API_BASE_URL": "https://rrenterprises.frappe.cloud",
+  "API_TOKEN": "<api_key>:<api_secret>",
+  "DEV_ROLE": "admin",
+  "DEV_ENTREPRENEUR": ""
+}

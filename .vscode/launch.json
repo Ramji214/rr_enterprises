@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "RR (stage, API token)",
+      "request": "launch",
+      "type": "dart",
+      "args": ["--dart-define-from-file=config/dev.json"]
+    },
+    {
+      "name": "RR (stage, login)",
+      "request": "launch",
+      "type": "dart"
+    }
+  ]
+}
